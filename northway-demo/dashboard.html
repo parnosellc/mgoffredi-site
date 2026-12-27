@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marketing dashboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <p class="brand"><span class="dot"></span><a href="index.html">Northway Fitness &middot; Paid media</a></p>
+    <span class="demo-flag">Sample data</span>
+    <nav>
+      <a href="index.html">Directory</a>
+      <a href="dashboard.html" aria-current="page">Dashboard</a>
+      <a href="top-performers.html">Top ads</a>
+      <a href="monday-report.html">Monday</a>
+      <a href="thursday-report.html">Thursday</a>
+      <a href="ads-tested.html">Ads tested</a>
+      <a href="series.html">Series</a>
+      <a href="segments.html">Elements</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="pagehead">
+    <p class="eyebrow">Dashboard</p>
+    <h1>Where the money went</h1>
+    <p class="qline">Where did the money go?</p>
+    <p class="standfirst">Complete days through Sunday 21 December. Spend and sales are summed at ad level across both ad accounts.</p>
+    <p class="meta-line">
+      <span>Built 22 Dec 2026, 07:30</span>
+      <span>Target: $100 BI CPA</span>
+      <span>USD</span>
+    </p>
+  </div>
+
+  <section>
+    <div class="tiles">
+      <div class="tile">
+        <span class="label">Spend</span>
+        <span class="value">$142,400</span>
+        <span class="foot"><span class="delta up-good">&uarr; 10.5%</span> vs $128,900</span>
+      </div>
+      <div class="tile flag-warn">
+        <span class="label">BI CPA</span>
+        <span class="value">$100.49</span>
+        <span class="foot">0.5% over target &middot; <span class="delta down-good">&darr; 4.0%</span> vs last wk</span>
+      </div>
+      <div class="tile">
+        <span class="label">Sales</span>
+        <span class="value">1,417</span>
+        <span class="foot"><span class="delta up-good">&uarr; 15.1%</span> vs 1,231</span>
+      </div>
+      <div class="tile">
+        <span class="label">Platform CPA</span>
+        <span class="value">$85.17</span>
+        <span class="foot">1,672 reported purchases</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="callout">
+      <strong>The platform reports 18% more sales than the business records.</strong> Both numbers are on this page on purpose. The platform figure is what the buying algorithm optimises toward, so it drives every ad-level decision; the BI figure is the one tied to money that actually arrived. The ratio is measured weekly, not assumed &mdash; it was 1.21 in November and 1.18 last week.
+    </div>
+  </section>
+
+  <section>
+    <div class="chartcard">
+      <div class="chart-head">
+        <h3>Daily BI cost per acquisition</h3>
+        <div class="legend">
+          <span><i class="swatch" style="background:var(--series-1)"></i> BI CPA</span>
+          <span><i class="swatch" style="background:var(--axis)"></i> $100 target</span>
+        </div>
+      </div>
+      <figure class="chart">
+        <svg viewBox="0 0 720 240" role="img" aria-label="Line chart of daily BI cost per acquisition from 15 to 21 December, ranging between $96.80 and $104.70, crossing the $100 target line mid-week.">
+          <g stroke="var(--grid)" stroke-width="1">
+            <line x1="46" y1="16" x2="704" y2="16"></line>
+            <line x1="46" y1="63.5" x2="704" y2="63.5"></line>
+            <line x1="46" y1="158.5" x2="704" y2="158.5"></line>
+            <line x1="46" y1="206" x2="704" y2="206"></line>
+          </g>
+          <g class="axis-label" text-anchor="end">
+            <text x="38" y="20">$110</text>
+            <text x="38" y="67.5">$105</text>
+            <text x="38" y="115">$100</text>
+            <text x="38" y="162.5">$95</text>
+            <text x="38" y="210">$90</text>
+          </g>
+          <line x1="46" y1="111" x2="704" y2="111" stroke="var(--axis)" stroke-width="1.5" stroke-dasharray="5 4"></line>
+          <path d="M46,74.9 L155.7,101.5 L265.3,120.5 L375,141.4 L484.7,92 L594.3,66.35 L704,136.65 L704,206 L46,206 Z"
+                fill="var(--series-1)" opacity="0.10"></path>
+          <path d="M46,74.9 L155.7,101.5 L265.3,120.5 L375,141.4 L484.7,92 L594.3,66.35 L704,136.65"
+                fill="none" stroke="var(--series-1)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          <g fill="var(--series-1)">
+            <circle cx="46" cy="74.9" r="4" tabindex="0" data-tip="<b>Mon 15 Dec</b><br>CPA $103.80 &middot; 185 sales"></circle>
+            <circle cx="155.7" cy="101.5" r="4" tabindex="0" data-tip="<b>Tue 16 Dec</b><br>CPA $101.00 &middot; 196 sales"></circle>
+            <circle cx="265.3" cy="120.5" r="4" tabindex="0" data-tip="<b>Wed 17 Dec</b><br>CPA $99.00 &middot; 206 sales"></circle>
+            <circle cx="375" cy="141.4" r="4" tabindex="0" data-tip="<b>Thu 18 Dec</b><br>CPA $96.80 &middot; 218 sales"></circle>
+            <circle cx="484.7" cy="92" r="4" tabindex="0" data-tip="<b>Fri 19 Dec</b><br>CPA $102.00 &middot; 202 sales"></circle>
+            <circle cx="594.3" cy="66.35" r="4" tabindex="0" data-tip="<b>Sat 20 Dec</b><br>CPA $104.70 &middot; 191 sales"></circle>
+            <circle cx="704" cy="136.65" r="6" stroke="var(--card)" stroke-width="2" tabindex="0" data-tip="<b>Sun 21 Dec</b><br>CPA $97.30 &middot; 219 sales"></circle>
+          </g>
+          <text x="704" y="164" class="axis-label" text-anchor="end" fill="var(--series-1)" font-weight="650">$97.30</text>
+          <g class="axis-label" text-anchor="middle">
+            <text x="46" y="228">Mon 15</text>
+            <text x="155.7" y="228">Tue 16</text>
+            <text x="265.3" y="228">Wed 17</text>
+            <text x="375" y="228">Thu 18</text>
+            <text x="484.7" y="228">Fri 19</text>
+            <text x="594.3" y="228">Sat 20</text>
+            <text x="704" y="228">Sun 21</text>
+          </g>
+        </svg>
+      </figure>
+      <p class="sub" style="margin:12px 0 0">The Saturday spike is normal for this account &mdash; weekend traffic converts worse and costs more, and we spend into it deliberately because volume is cheap. Thursday is the week's floor at $96.80.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Where the spend went</h2>
+    <p class="sub">Grouped by the destination URL of the ad, not by campaign name. Campaign names get edited; URLs do not.</p>
+    <div class="card table-scroll">
+      <table>
+        <caption>Week of 15&ndash;21 December. Buckets sum to the account total.</caption>
+        <thead>
+          <tr>
+            <th class="name">Funnel</th>
+            <th class="num">Spend</th>
+            <th class="num">Share</th>
+            <th class="num">Sales</th>
+            <th class="num">BI CPA</th>
+            <th class="num">vs target</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="name">Video sales letter <span class="mono">/watch</span></td>
+            <td class="num">$96,832</td><td class="num">68%</td><td class="num">1,004</td>
+            <td class="num">$96.45</td>
+            <td class="num"><span class="pill good"><span class="ic">&check;</span> 3.6% under</span></td>
+          </tr>
+          <tr>
+            <td class="name">Starter kit page <span class="mono">/kit</span></td>
+            <td class="num">$44,144</td><td class="num">31%</td><td class="num">401</td>
+            <td class="num">$110.08</td>
+            <td class="num"><span class="pill warn"><span class="ic">!</span> 10.1% over</span></td>
+          </tr>
+          <tr>
+            <td class="name">Kit page variant <span class="mono">/kit-b</span></td>
+            <td class="num">$1,424</td><td class="num">1%</td><td class="num">12</td>
+            <td class="num">$118.67</td>
+            <td class="num"><span class="pill">Live test</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>Reading this page</h2>
+    <div class="cols-2">
+      <div class="card">
+        <h3>Two cost figures, one target</h3>
+        <p class="sub" style="margin:4px 0 0">The $100 target is a BI number &mdash; cost per sale as the business intelligence reports it, not as the ad platform counts it. The platform proxy derived from last week's ratio is about $85 &mdash; that is what individual ads get judged against, because the platform is the only source with ad-level detail.</p>
+      </div>
+      <div class="card">
+        <h3>What is excluded</h3>
+        <p class="sub" style="margin:4px 0 0">One engagement campaign buying video views sits outside every cost table on this page. It is not optimising for purchases, so its cost per acquisition is meaningless and discussing it wastes meeting time.</p>
+      </div>
+    </div>
+  </section>
+
+  <a class="back" href="index.html">&larr; All reports</a>
+
+  <footer class="site">
+    <p>Sample data. Northway Fitness is a fictional brand.</p>
+  </footer>
+
+</main>
+
+<script src="assets/chart.js"></script>
+</body>
+</html>

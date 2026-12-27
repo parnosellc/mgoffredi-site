@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Series performance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <p class="brand"><span class="dot"></span><a href="index.html">Northway Fitness &middot; Paid media</a></p>
+    <span class="demo-flag">Sample data</span>
+    <nav>
+      <a href="index.html">Directory</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="top-performers.html">Top ads</a>
+      <a href="monday-report.html">Monday</a>
+      <a href="thursday-report.html">Thursday</a>
+      <a href="ads-tested.html">Ads tested</a>
+      <a href="series.html" aria-current="page">Series</a>
+      <a href="segments.html">Elements</a>
+    </nav>
+  </div>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <g id="thumb-stand" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="43" cy="30" r="8" stroke="none"></circle>
+      <path fill="none" d="M43,41 L44,66"></path>
+      <path fill="none" d="M43,49 L30,62"></path>
+      <path fill="none" d="M43,49 L57,59"></path>
+      <path fill="none" d="M44,66 L34,90"></path>
+      <path fill="none" d="M44,66 L54,90"></path>
+    </g>
+    <g id="thumb-pair" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="26" cy="36" r="6" stroke="none"></circle>
+      <path fill="none" d="M26,45 L28,66 M26,51 L16,62 M28,66 L21,90 M28,66 L35,90"></path>
+      <circle cx="61" cy="32" r="6" stroke="none"></circle>
+      <path fill="none" d="M61,41 L61,64 M61,47 L50,36 M61,47 L72,36 M61,64 L54,90 M61,64 L68,90"></path>
+    </g>
+    <g id="thumb-cards" stroke="none" opacity="0.3">
+      <rect x="14" y="22" width="48" height="60" rx="6"></rect>
+      <rect x="22" y="30" width="48" height="60" rx="6"></rect>
+      <rect x="30" y="38" width="42" height="52" rx="6"></rect>
+    </g>
+    <g id="mini-clip" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="22" cy="18" r="5" stroke="none"></circle>
+      <path fill="none" d="M22,25 L22,36 M22,29 L15,35 M22,29 L29,34 M22,36 L17,48 M22,36 L28,48"></path>
+    </g>
+  </defs>
+</svg>
+
+<main class="wrap">
+
+  <div class="pagehead">
+    <p class="eyebrow">Creative families</p>
+    <h1>Series performance</h1>
+    <p class="qline">What are our creative test results?</p>
+    <p class="standfirst">Creatives are grouped into series &mdash; a concept and a number &mdash; and graded on lifetime cost per acquisition, hook rate, link click-through and cost per click, with the last seven days compared against lifetime. Return on ad spend lives on the top-performers page, at ad level, where it is actionable.</p>
+    <p class="meta-line">
+      <span>Last updated 22 Dec 2026, 08:00</span>
+      <span>Data through 21 Dec</span>
+      <span>Refreshes automatically every morning</span>
+    </p>
+  </div>
+
+  <section>
+    <div class="callout">
+      <strong>CPA</strong> = spend &divide; sales &nbsp;&middot;&nbsp; <strong>Hook</strong> = 3-second views &divide; impressions &nbsp;&middot;&nbsp; <strong>Link CTR</strong> = link clicks &divide; impressions &nbsp;&middot;&nbsp; <strong>CPC</strong> = spend &divide; link clicks.<br>
+      The small line under each metric compares the last seven days against the lifetime figure above it. Green means improving.
+    </div>
+  </section>
+
+  <div class="filterbar">
+    <div class="fgroup">
+      <span>Funnel</span>
+      <div class="seg" data-filter="funnel">
+        <button type="button" data-v="all" aria-pressed="true">All funnels</button>
+        <button type="button" data-v="vsl" aria-pressed="false">VSL</button>
+        <button type="button" data-v="kit" aria-pressed="false">Kit</button>
+      </div>
+    </div>
+    <div class="fgroup">
+      <span>Performance</span>
+      <div class="seg" data-filter="perf">
+        <button type="button" data-v="any" aria-pressed="true">Any</button>
+        <button type="button" data-v="top" aria-pressed="false">Top performers</button>
+        <button type="button" data-v="lag" aria-pressed="false">Laggards</button>
+      </div>
+    </div>
+    <div class="fgroup">
+      <span>Age</span>
+      <div class="seg" data-filter="age">
+        <button type="button" data-v="any" aria-pressed="true">Any age</button>
+        <button type="button" data-v="30" aria-pressed="false">New: 30d</button>
+        <button type="button" data-v="14" aria-pressed="false">New: 14d</button>
+      </div>
+    </div>
+    <div class="fgroup">
+      <span>Sort</span>
+      <div class="seg" data-filter="sort">
+        <button type="button" data-v="spend" aria-pressed="true">Spend, highest</button>
+        <button type="button" data-v="cpa" aria-pressed="false">CPA, best</button>
+      </div>
+    </div>
+    <p class="fcount" id="fcount">6 series shown</p>
+  </div>
+
+  <div id="serieslist">
+
+    <!-- NW012 -->
+    <article class="scard" data-funnel="vsl" data-perf="top" data-age="18" data-cpa="89.27" data-spend="186400">
+      <div class="scard-head">
+        <div class="sthumb"><svg viewBox="0 0 86 108"><use href="#thumb-stand"></use></svg></div>
+        <div>
+          <div class="scard-title">
+            <h3>NW012</h3>
+            <span class="badge-type">Mixed &middot; 14v/3i</span>
+            <span class="pill good"><span class="ic">&starf;</span> Highlight</span>
+          </div>
+          <p class="subline">
+            <span>Stairs-test family &middot; series 12 &middot; 17 creatives</span>
+            <span class="pill good"><span class="ic">&darr;</span> 7.4% better than VSL avg (30d)</span>
+          </p>
+          <p class="subline"><span>First delivery 4 Dec &middot; best sustained stretch held under the series average, 9&ndash;21 Dec.</span></p>
+        </div>
+      </div>
+      <div class="metrics">
+        <div class="metric"><div class="k">Lifetime spend</div><div class="v">$186,400</div><div class="d">2,088 sales</div></div>
+        <div class="metric"><div class="k">CPA</div><div class="v">$89.27</div><div class="d">7d $84.10 <span class="dp better">&darr; 5.8%</span></div></div>
+        <div class="metric"><div class="k">Hook rate</div><div class="v">34.2%</div><div class="d">7d 35.1% <span class="dp better">&uarr; 2.6%</span></div></div>
+        <div class="metric"><div class="k">Link CTR</div><div class="v">2.41%</div><div class="d">7d 2.52% <span class="dp better">&uarr; 4.6%</span></div></div>
+        <div class="metric"><div class="k">CPC (link)</div><div class="v">$1.86</div><div class="d">7d $1.79 <span class="dp better">&darr; 3.8%</span></div></div>
+      </div>
+      <div class="adlist">
+        <div class="k">Top ads</div>
+        <div class="adrow hd"><span></span><span>Ad</span><span class="n">Spend</span><span class="n">CPA</span><span class="n">Hook</span><span class="n">CTR</span></div>
+        <div class="adrow"><span class="ic">VID</span><span class="nm">kit_vsl_sl0042_sm0023_sc0005_9x16</span><span class="n">$61,400</span><span class="n">$78.40</span><span class="n">34.2%</span><span class="n">2.61%</span></div>
+        <div class="adrow"><span class="ic">VID</span><span class="nm">kit_vsl_sl0042_sm0011_sc0005_9x16</span><span class="n">$38,900</span><span class="n">$84.10</span><span class="n">33.8%</span><span class="n">2.48%</span></div>
+        <details class="allads">
+          <summary>All 17 ads</summary>
+          <div class="adrow"><span class="ic">VID</span><span class="nm">kit_vsl_sl0042_sm0023_sc0012_9x16</span><span class="n">$27,300</span><span class="n">$88.90</span><span class="n">33.1%</span><span class="n">2.39%</span></div>
+          <div class="adrow"><span class="ic">VID</span><span class="nm">kit_vsl_sl0042_sm0030_sc0005_4x5</span><span class="n">$19,800</span><span class="n">$95.20</span><span class="n">31.4%</span><span class="n">2.22%</span></div>
+          <div class="adrow"><span class="ic">IMG</span><span class="nm">kit_page_sl0042_sm0023_sc0005_4x5</span><span class="n">$11,600</span><span class="n">$103.40</span><span class="n">&mdash;</span><span class="n">1.88%</span></div>
+          <div class="adrow"><span class="ic">VID</span><span class="nm">kit_vsl_sl0042_sm0011_sc0021_9x16</span><span class="n">$9,200</span><span class="n">$108.70</span><span class="n">29.9%</span><span class="n">2.04%</span></div>
+        </details>
+      </div>
+      <div class="panel">
+        <div class="k">Keep and reuse &mdash; proven building blocks</div>
+        <div class="slots">
+          <div class="slot"><div class="mini"><svg viewBox="0 0 44 56"><use href="#mini-clip"></use></svg></div><div><div class="role">Best hook</div><div class="nick">The stairs test</div><div class="cd">sl0042</div></div></div>
+          <div class="slot"><div class="mini"><svg viewBox="0 0 44 56"><use href="#mini-clip"></use></svg></div><div><div class="role">Best body</div><div class="nick">The 12-week study</div><div class="cd">sm0023</div></div></div>
+          <div class="slot"><div class="mini"><svg viewBox="0 0 44 56"><use href="#mini-clip"></use></svg></div><div><div class="role">Best close</div><div class="nick">Risk-free 30 days</div><div class="cd">sc0005</div></div></div>
+        </div>
+        <div class="k" style="margin-top:14px">Watch-outs</div>
+        <ul class="watchouts">
+          <li>53% of this series' sales ride on one creative, and 71% on one hook.</li>
+          <li><span class="mono">sm0030</span> has run in only one ad. Worth a second shot before judging it.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- NW009 -->
+    <article class="scard" data-funnel="vsl" data-perf="top" data-age="50" data-cpa="92.85" data-spend="142900">
+      <div class="scard-head">
+        <div class="sthumb"><svg viewBox="0 0 86 108"><use href="#thumb-pair"></use></svg></div>
+        <div>
+          <div class="scard-title">
+            <h3>NW009</h3>
+            <span class="badge-type">Mixed &middot; 11v/2i</span>
+          </div>
+          <p class="subline">
+            <span>Study-and-proof &middot; series 9 &middot; 13 creatives</span>
+            <span class="pill good"><span class="ic">&darr;</span> 3.7% better than VSL avg (30d)</span>
+          </p>
+          <p class="subline"><span>First delivery 2 Nov &middot; still delivering.</span></p>
+        </div>
+      </div>
+      <div class="metrics">
+        <div class="metric"><div class="k">Lifetime spend</div><div class="v">$142,900</div><div class="d">1,539 sales</div></div>
+        <div class="metric"><div class="k">CPA</div><div class="v">$92.85</div><div class="d">7d $95.40 <span class="dp worse">&uarr; 2.7%</span></div></div>
+        <div class="metric"><div class="k">Hook rate</div><div class="v">29.8%</div><div class="d">7d 29.1% <span class="dp worse">&darr; 2.3%</span></div></div>
+        <div class="metric"><div class="k">Link CTR</div><div class="v">2.18%</div><div class="d">7d 2.11% <span class="dp worse">&darr; 3.2%</span></div></div>
+        <div class="metric"><div class="k">CPC (link)</div><div class="v">$2.04</div><div class="d">7d $2.09 <span class="dp worse">&uarr; 2.5%</span></div></div>
+      </div>
+      <div class="adlist">
+        <div class="k">Top ads</div>
+        <div class="adrow hd"><span></span><span>Ad</span><span class="n">Spend</span><span class="n">CPA</span><span class="n">Hook</span><span class="n">CTR</span></div>
+        <div class="adrow"><span class="ic">VID</span><span class="nm">kit_vsl_sl0017_sm0023_sc0012_9x16</span><span class="n">$44,100</span><span class="n">$89.90</span><span class="n">31.8%</span><span class="n">2.31%</span></div>
+        <div class="adrow"><span class="ic">VID</span><span class="nm">kit_vsl_sl0008_sm0023_sc0005_9x16</span><span class="n">$31,700</span><span class="n">$91.40</span><span class="n">27.1%</span><span class="n">2.24%</span></div>
+        <details class="allads">
+          <summary>All 13 ads</summary>
+          <div class="adrow"><span class="ic">VID</span><span class="nm">kit_vsl_sl0008_sm0011_sc0012_9x16</span><span class="n">$24,800</span><span class="n">$94.60</span><span class="n">26.8%</span><span class="n">2.12%</span></div>
+          <div class="adrow"><span class="ic">VID</span><span class="nm">kit_vsl_sl0017_sm0004_sc0005_4x5</span><span class="n">$16,200</span><span class="n">$99.80</span><span class="n">25.4%</span><span class="n">1.96%</span></div>
+          <div class="adrow"><span class="ic">IMG</span><span class="nm">kit_page_sl0017_sm0023_sc0005_4x5</span><span class="n">$8,900</span><span class="n">$112.30</span><span class="n">&mdash;</span><span class="n">1.71%</span></div>
+        </details>
+      </div>
+      <div class="panel">
+        <div class="k">Keep and reuse &mdash; proven building blocks</div>
+        <div class="slots">
+          <div class="slot"><div class="mini"><svg viewBox="0 0 44 56"><use href="#mini-clip"></use></svg></div><div><div class="role">Best hook</div><div class="nick">Doctor&rsquo;s waiting room</div><div class="cd">sl0017</div></div></div>
+          <div class="slot"><div class="mini"><svg viewBox="0 0 44 56"><use href="#mini-clip"></use></svg></div><div><div class="role">Best body</div><div class="nick">The 12-week study</div><div class="cd">sm0023</div></div></div>
+          <div class="slot"><div class="mini"><svg viewBox="0 0 44 56"><use href="#mini-clip"></use></svg></div><div><div class="role">Best close</div><div class="nick">Start tonight</div><div class="cd">sc0012</div></div></div>
+        </div>
+        <div class="k" style="margin-top:14px">Watch-outs</div>
+        <ul class="watchouts">
+          <li>Every metric moved the wrong way last week, and by a similar amount. That pattern is early fatigue, not noise in one measure.</li>
+          <li>Shares body <span class="mono">sm0023</span> with NW012. If that body tires, two series go at once.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- HAR004 -->
+    <article class="scard" data-funnel="kit" data-perf="mid" data-age="95" data-cpa="101.03" data-spend="98300">
+      <div class="scard-head">
+        <div class="sthumb"><svg viewBox="0 0 86 108"><use href="#thumb-stand"></use></svg></div>
+        <div>
+          <div class="scard-title">
+            <h3>HAR004</h3>
+            <span class="badge-type">Mixed &middot; 9v/6i</span>
+            <span class="pill warn"><span class="ic">!</span> Fatiguing</span>
+          </div>
+          <p class="subline">
+            <span>Morning-stiffness &middot; series 4 &middot; 15 creatives</span>
+            <span class="pill good"><span class="ic">&darr;</span> 8.2% better than Kit avg (30d)</span>
+          </p>
+          <p class="subline"><span>First delivery 18 Sep &middot; 7-day spend down 34% on lifetime pace, hook rate flat.</span></p>
+        </div>
+      </div>
+      <div class="metrics">
+        <div class="metric"><div class="k">Lifetime spend</div><div class="v">$98,300</div><div class="d">973 sales</div></div>
+        <div class="metric"><div class="k">CPA</div><div class="v">$101.03</div><div class="d">7d $121.70 <span class="dp worse">&uarr; 20.5%</span></div></div>
+        <div class="metric"><div class="k">Hook rate</div><div class="v">24.6%</div><div class="d">7d 24.4% <span class="dp worse">&darr; 0.8%</span></div></div>
+        <div class="metric"><div class="k">Link CTR</div><div class="v">1.92%</div><div class="d">7d 1.74% <span class="dp worse">&darr; 9.4%</span></div></div>
+        <div class="metric"><div class="k">CPC (link)</div><div class="v">$2.31</div><div class="d">7d $2.66 <span class="dp worse">&uarr; 15.2%</span></div></div>
+      </div>
+      <div class="adlist">
+        <div class="k">Top ads</div>
+        <div class="adrow hd"><span></span><span>Ad</span><span class="n">Spend</span><span class="n">CPA</span><span class="n">Hook</span><span class="n">CTR</span></div>
+        <div class="adrow"><span class="ic">VID</span><span class="nm">kit_page_sl0029_sm0004_sc0005_4x5</span><span class="n">$29,400</span><span class="n">$96.20</span><span class="n">24.9%</span><span class="n">1.98%</span></div>
+        <div class="adrow"><span class="ic">VID</span><span class="nm">kit_page_sl0029_sm0030_sc0012_9x16</span><span class="n">$21,800</span><span class="n">$99.70</span><span class="n">24.1%</span><span class="n">1.91%</span></div>
+        <details class="allads">
+          <summary>All 15 ads</summary>
+          <div class="adrow"><span class="ic">IMG</span><span class="nm">kit_page_sl0029_sm0004_sc0021_4x5</span><span class="n">$14,600</span><span class="n">$104.80</span><span class="n">&mdash;</span><span class="n">1.66%</span></div>
+          <div class="adrow"><span class="ic">IMG</span><span class="nm">kit_page_sl0029_sm0030_sc0005_1x1</span><span class="n">$11,200</span><span class="n">$112.40</span><span class="n">&mdash;</span><span class="n">1.58%</span></div>
+          <div class="adrow"><span class="ic">VID</span><span class="nm">kit_page_sl0029_sm0011_sc0012_4x5</span><span class="n">$8,700</span><span class="n">$118.90</span><span class="n">22.8%</span><span class="n">1.72%</span></div>
+        </details>
+      </div>
+      <div class="panel">
+        <div class="k">Keep and reuse &mdash; proven building blocks</div>
+        <div class="slots">
+          <div class="slot"><div class="mini"><svg viewBox="0 0 44 56"><use href="#mini-clip"></use></svg></div><div><div class="role">Best body</div><div class="nick">Physio explains it</div><div class="cd">sm0004</div></div></div>
+          <div class="slot"><div class="mini"><svg viewBox="0 0 44 56"><use href="#mini-clip"></use></svg></div><div><div class="role">Best close</div><div class="nick">Risk-free 30 days</div><div class="cd">sc0005</div></div></div>
+        </div>
+        <div class="k" style="margin-top:14px">Watch-outs</div>
+        <ul class="watchouts">
+          <li>Every ad in this series uses hook <span class="mono">sl0029</span>. The series is one opening, repackaged fifteen ways, and that opening is now the ceiling.</li>
+          <li>Cost per click is up 15% while hook rate is flat &mdash; the audience is seeing it and not clicking, which is wear-out rather than a bad opening.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- NW015 -->
+    <article class="scard" data-funnel="vsl" data-perf="lag" data-age="13" data-cpa="110.75" data-spend="41200">
+      <div class="scard-head">
+        <div class="sthumb"><svg viewBox="0 0 86 108"><use href="#thumb-pair"></use></svg></div>
+        <div>
+          <div class="scard-title">
+            <h3>NW015</h3>
+            <span class="badge-type">Video &middot; 7v</span>
+            <span class="pill">New</span>
+          </div>
+          <p class="subline">
+            <span>Waiting-room &middot; series 15 &middot; 7 creatives</span>
+            <span class="pill warn"><span class="ic">!</span> 6.9% worse than VSL avg (30d)</span>
+          </p>
+          <p class="subline"><span>First delivery 9 Dec &middot; 13 days old, still learning.</span></p>
+        </div>
+      </div>
+      <div class="metrics">
+        <div class="metric"><div class="k">Lifetime spend</div><div class="v">$41,200</div><div class="d">372 sales</div></div>
+        <div class="metric"><div class="k">CPA</div><div class="v">$110.75</div><div class="d">7d $102.30 <span class="dp better">&darr; 7.6%</span></div></div>
+        <div class="metric"><div class="k">Hook rate</div><div class="v">31.8%</div><div class="d">7d 32.4% <span class="dp better">&uarr; 1.9%</span></div></div>
+        <div class="metric"><div class="k">Link CTR</div><div class="v">2.26%</div><div class="d">7d 2.38% <span class="dp better">&uarr; 5.3%</span></div></div>
+        <div class="metric"><div class="k">CPC (link)</div><div class="v">$1.98</div><div class="d">7d $1.91 <span class="dp better">&darr; 3.5%</span></div></div>
+      </div>
+      <div class="adlist">
+        <div class="k">Top ads</div>
+        <div class="adrow hd"><span></span><span>Ad</span><span class="n">Spend</span><span class="n">CPA</span><span class="n">Hook</span><span class="n">CTR</span></div>
+        <div class="adrow"><span class="ic">VID</span><span class="nm">kit_vsl_sl0017_sm0023_sc0005_9x16</span><span class="n">$14,900</span><span class="n">$98.60</span><span class="n">32.9%</span><span class="n">2.41%</span></div>
+        <div class="adrow"><span class="ic">VID</span><span class="nm">kit_vsl_sl0017_sm0011_sc0012_9x16</span><span class="n">$11,300</span><span class="n">$106.20</span><span class="n">31.4%</span><span class="n">2.28%</span></div>
+        <details class="allads">
+          <summary>All 7 ads</summary>
+          <div class="adrow"><span class="ic">VID</span><span class="nm">kit_vsl_sl0017_sm0030_sc0005_9x16</span><span class="n">$6,800</span><span class="n">$114.70</span><span class="n">30.2%</span><span class="n">2.11%</span></div>
+          <div class="adrow"><span class="ic">VID</span><span class="nm">kit_vsl_sl0061_sm0023_sc0012_4x5</span><span class="n">$4,100</span><span class="n">$121.40</span><span class="n">29.1%</span><span class="n">2.02%</span></div>
+        </details>
+      </div>
+      <div class="panel">
+        <div class="k">Keep and reuse &mdash; proven building blocks</div>
+        <p class="empty-note">No element has run in two or more ads yet &mdash; this series is still testing mostly one-off pieces.</p>
+        <div class="k" style="margin-top:14px">Watch-outs</div>
+        <ul class="watchouts">
+          <li>Lifetime CPA sits above target but every seven-day figure is improving. Judge this one at 40 sales, not now.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- UGC-R2 -->
+    <article class="scard" data-funnel="kit" data-perf="mid" data-age="31" data-cpa="107.69" data-spend="33600">
+      <div class="scard-head">
+        <div class="sthumb"><svg viewBox="0 0 86 108"><use href="#thumb-cards"></use></svg></div>
+        <div>
+          <div class="scard-title">
+            <h3>UGC-R2</h3>
+            <span class="badge-type">Image &middot; 12i</span>
+          </div>
+          <p class="subline">
+            <span>Creator round 2 &middot; 12 creatives</span>
+            <span class="pill warn"><span class="ic">!</span> 3.9% worse than Kit avg (30d)</span>
+          </p>
+          <p class="subline"><span>First delivery 21 Nov &middot; still delivering.</span></p>
+        </div>
+      </div>
+      <div class="metrics">
+        <div class="metric"><div class="k">Lifetime spend</div><div class="v">$33,600</div><div class="d">312 sales</div></div>
+        <div class="metric"><div class="k">CPA</div><div class="v">$107.69</div><div class="d">7d $105.80 <span class="dp better">&darr; 1.8%</span></div></div>
+        <div class="metric"><div class="k">Hook rate</div><div class="v">0%</div><div class="d">Image series</div></div>
+        <div class="metric"><div class="k">Link CTR</div><div class="v">1.74%</div><div class="d">7d 1.70% <span class="dp worse">&darr; 2.3%</span></div></div>
+        <div class="metric"><div class="k">CPC (link)</div><div class="v">$2.48</div><div class="d">7d $2.51 <span class="dp worse">&uarr; 1.2%</span></div></div>
+      </div>
+      <div class="adlist">
+        <div class="k">Top ads</div>
+        <div class="adrow hd"><span></span><span>Ad</span><span class="n">Spend</span><span class="n">CPA</span><span class="n">Hook</span><span class="n">CTR</span></div>
+        <div class="adrow"><span class="ic">IMG</span><span class="nm">kit_ugc_creator04_b_4x5</span><span class="n">$9,800</span><span class="n">$99.40</span><span class="n">&mdash;</span><span class="n">1.91%</span></div>
+        <div class="adrow"><span class="ic">IMG</span><span class="nm">kit_ugc_creator11_a_4x5</span><span class="n">$7,200</span><span class="n">$104.60</span><span class="n">&mdash;</span><span class="n">1.82%</span></div>
+        <details class="allads">
+          <summary>All 12 ads</summary>
+          <div class="adrow"><span class="ic">IMG</span><span class="nm">kit_ugc_creator04_c_1x1</span><span class="n">$5,400</span><span class="n">$110.20</span><span class="n">&mdash;</span><span class="n">1.68%</span></div>
+          <div class="adrow"><span class="ic">IMG</span><span class="nm">kit_ugc_creator07_a_4x5</span><span class="n">$4,100</span><span class="n">$118.90</span><span class="n">&mdash;</span><span class="n">1.54%</span></div>
+        </details>
+      </div>
+      <div class="panel">
+        <div class="k">Watch-outs</div>
+        <ul class="watchouts">
+          <li>Image-only, so there is no hook rate to read. CTR is the earliest signal this series gives you.</li>
+          <li>Two of twelve creators carry 51% of the spend. The rest have not been given enough to judge.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- NW007 -->
+    <article class="scard" data-funnel="kit" data-perf="lag" data-age="73" data-cpa="115.13" data-spend="27400">
+      <div class="scard-head">
+        <div class="sthumb"><svg viewBox="0 0 86 108"><use href="#thumb-cards"></use></svg></div>
+        <div>
+          <div class="scard-title">
+            <h3>NW007</h3>
+            <span class="badge-type">Image &middot; 8i</span>
+            <span class="pill crit"><span class="ic">&times;</span> Killed 8 Dec</span>
+          </div>
+          <p class="subline">
+            <span>Before-and-after grid &middot; series 7 &middot; 8 creatives</span>
+            <span class="pill crit"><span class="ic">&uarr;</span> 12.4% worse than Kit avg (30d)</span>
+          </p>
+          <p class="subline"><span>First delivery 10 Oct &middot; no longer delivering.</span></p>
+        </div>
+      </div>
+      <div class="metrics">
+        <div class="metric"><div class="k">Lifetime spend</div><div class="v">$27,400</div><div class="d">238 sales</div></div>
+        <div class="metric"><div class="k">CPA</div><div class="v">$115.13</div><div class="d">7d &mdash;</div></div>
+        <div class="metric"><div class="k">Hook rate</div><div class="v">0%</div><div class="d">Image series</div></div>
+        <div class="metric"><div class="k">Link CTR</div><div class="v">1.51%</div><div class="d">7d &mdash;</div></div>
+        <div class="metric"><div class="k">CPC (link)</div><div class="v">$2.72</div><div class="d">7d &mdash;</div></div>
+      </div>
+      <div class="adlist">
+        <div class="k">Top ads</div>
+        <div class="adrow hd"><span></span><span>Ad</span><span class="n">Spend</span><span class="n">CPA</span><span class="n">Hook</span><span class="n">CTR</span></div>
+        <div class="adrow"><span class="ic">IMG</span><span class="nm">kit_page_grid_v2_4x5</span><span class="n">$9,100</span><span class="n">$108.70</span><span class="n">&mdash;</span><span class="n">1.62%</span></div>
+        <div class="adrow"><span class="ic">IMG</span><span class="nm">kit_page_grid_v4_1x1</span><span class="n">$6,800</span><span class="n">$114.20</span><span class="n">&mdash;</span><span class="n">1.55%</span></div>
+      </div>
+      <div class="panel">
+        <div class="k">Watch-outs</div>
+        <ul class="watchouts">
+          <li>Killed on 8 December after three weeks above the ceiling. Locked out of retesting for 30 days.</li>
+          <li>Worth revisiting as video. The concept never got a motion treatment, so what failed may be the format rather than the idea.</li>
+        </ul>
+      </div>
+    </article>
+
+    <!-- Unclassified -->
+    <article class="scard" data-pin="last" data-funnel="any" data-perf="any" data-age="999" data-cpa="105.85" data-spend="152000">
+      <div class="scard-head">
+        <div class="sthumb"><svg viewBox="0 0 86 108"><rect x="22" y="34" width="42" height="40" rx="6" stroke="none" opacity="0.3"></rect></svg></div>
+        <div>
+          <div class="scard-title">
+            <h3>Unclassified</h3>
+            <span class="badge-type">Mixed</span>
+            <span class="pill warn"><span class="ic">!</span> 22.3% of all spend</span>
+          </div>
+          <p class="subline"><span>Creative that does not resolve to a series &middot; 94 creatives</span></p>
+        </div>
+      </div>
+      <div class="metrics">
+        <div class="metric"><div class="k">Lifetime spend</div><div class="v">$152,000</div><div class="d">1,436 sales</div></div>
+        <div class="metric"><div class="k">CPA</div><div class="v">$105.85</div><div class="d">7d $107.20 <span class="dp worse">&uarr; 1.3%</span></div></div>
+        <div class="metric"><div class="k">Hook rate</div><div class="v">22.1%</div><div class="d">mixed formats</div></div>
+        <div class="metric"><div class="k">Link CTR</div><div class="v">1.68%</div><div class="d">7d 1.66%</div></div>
+        <div class="metric"><div class="k">CPC (link)</div><div class="v">$2.54</div><div class="d">7d $2.58</div></div>
+      </div>
+      <div class="panel">
+        <div class="k">Why this card exists</div>
+        <ul class="watchouts">
+          <li>Most of it is creative made before the naming convention existed. Dropping those rows would make this page look complete while hiding a fifth of the account.</li>
+          <li>Classified plus unclassified sums to the account total. That is asserted on every build, not assumed.</li>
+          <li>As the back catalogue retires this number should fall. If it rises, something has broken in the naming.</li>
+        </ul>
+      </div>
+    </article>
+
+  </div>
+
+  <a class="back" href="index.html">&larr; All reports</a>
+
+  <footer class="site">
+    <p>Sample data. Northway Fitness is a fictional brand. A series is a family of related executions, not a request number from the creative team &mdash; one request often contains several distinct concepts, and each should be its own series here.</p>
+  </footer>
+
+</main>
+
+<script src="assets/chart.js"></script>
+<script>
+(function () {
+  var state = { funnel: 'all', perf: 'any', age: 'any', sort: 'spend' };
+  var list = document.getElementById('serieslist');
+  var cards = Array.prototype.slice.call(list.querySelectorAll('.scard'));
+  var count = document.getElementById('fcount');
+
+  function apply() {
+    var shown = 0;
+    cards.forEach(function (c) {
+      var pinned = c.dataset.pin === 'last';
+      var ok = true;
+      if (!pinned) {
+        if (state.funnel !== 'all' && c.dataset.funnel !== state.funnel) ok = false;
+        if (state.perf !== 'any' && c.dataset.perf !== state.perf) ok = false;
+        if (state.age !== 'any' && Number(c.dataset.age) > Number(state.age)) ok = false;
+      }
+      c.hidden = !ok;
+      if (ok && !pinned) shown++;
+    });
+    var sorted = cards.slice().sort(function (a, b) {
+      if (a.dataset.pin === 'last') return 1;
+      if (b.dataset.pin === 'last') return -1;
+      return state.sort === 'cpa'
+        ? Number(a.dataset.cpa) - Number(b.dataset.cpa)
+        : Number(b.dataset.spend) - Number(a.dataset.spend);
+    });
+    sorted.forEach(function (c) { list.appendChild(c); });
+    count.textContent = shown + (shown === 1 ? ' series shown' : ' series shown');
+  }
+
+  document.querySelectorAll('.seg').forEach(function (seg) {
+    seg.addEventListener('click', function (e) {
+      var btn = e.target.closest('button');
+      if (!btn) return;
+      seg.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      state[seg.dataset.filter] = btn.dataset.v;
+      apply();
+    });
+  });
+
+  apply();
+})();
+</script>
+</body>
+</html>
