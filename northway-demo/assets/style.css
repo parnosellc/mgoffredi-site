@@ -570,9 +570,9 @@ a.back:hover { color: var(--accent); }
 .dp.better { color: var(--good-text); }
 .dp.worse { color: var(--critical); }
 
-.adlist { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line-soft); }
-.adlist > .k { font-size: 11.5px; font-weight: 650; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 6px; }
-.adrow {
+.toplist { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line-soft); }
+.toplist > .k { font-size: 11.5px; font-weight: 650; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 6px; }
+.trow {
   display: grid;
   grid-template-columns: 22px minmax(0,1fr) repeat(4, 74px);
   gap: 10px;
@@ -582,15 +582,15 @@ a.back:hover { color: var(--accent); }
   font-size: 13.5px;
   font-variant-numeric: tabular-nums;
 }
-.adrow:last-child { border-bottom: none; }
-.adrow .ic { color: var(--ink-3); font-size: 12px; font-weight: 650; }
-.adrow .nm { font-family: var(--mono); font-size: 11.5px; color: var(--ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.adrow .n { text-align: right; }
-.adrow.hd { border-bottom: 1px solid var(--line); padding-bottom: 5px; }
-.adrow.hd span { font-size: 11px; font-weight: 650; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); }
-details.allads { margin-top: 8px; }
-details.allads summary { font-size: 13.5px; color: var(--accent); cursor: pointer; padding: 4px 0; }
-details.allads summary::marker { color: var(--ink-3); }
+.trow:last-child { border-bottom: none; }
+.trow .ic { color: var(--ink-3); font-size: 12px; font-weight: 650; }
+.trow .nm { font-family: var(--mono); font-size: 11.5px; color: var(--ink-2); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.trow .n { text-align: right; }
+.trow.hd { border-bottom: 1px solid var(--line); padding-bottom: 5px; }
+.trow.hd span { font-size: 11px; font-weight: 650; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); }
+details.allrows { margin-top: 8px; }
+details.allrows summary { font-size: 13.5px; color: var(--accent); cursor: pointer; padding: 4px 0; }
+details.allrows summary::marker { color: var(--ink-3); }
 
 .panel { margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--line-soft); }
 .panel > .k { font-size: 11.5px; font-weight: 650; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-3); margin-bottom: 9px; }
